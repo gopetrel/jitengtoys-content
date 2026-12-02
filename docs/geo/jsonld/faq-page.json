@@ -81,6 +81,46 @@
         "@type": "Answer",
         "text": "Compare the product type and intended play experience, material and pack specification, quantity per SKU, packaging and destination-market requirements. Confirm the exact formulation and package for the selected item before ordering."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a buyer record during toy pre-shipment inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record the lot and carton identifiers, the sampling plan, and the identity of each selected unit. Use repeatable product-specific function checks, keep unit-level findings, and compare packout, labels and barcodes with the approved artwork revision."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What evidence helps assess toy moisture or mould damage in transit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Photograph container walls, condensation and wet cartons when the container is opened, before unloading. Keep available origin moisture checks, dry-packing and desiccant specifications, loading photographs, and the arrival inspection record together for the shipment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a buyer choose a toy carton transit test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose the test sequence for the actual distribution route and package format, such as parcel shipment or palletized loads. Define pass criteria for the toy, retail pack, carton closure and stackability, and review the test again when the pack configuration or carton supplier changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should multilingual toy packaging be planned across markets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Map destination markets, required languages and warning text before artwork begins. Use a shared panel only when required information remains legible; otherwise plan market-specific versions and approve physical proofs for each version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should buyers confirm before approving toy age grading and warnings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Base the age grade on the play pattern, the child capabilities needed, the intended developmental stage and product hazards. Check that the warnings, package artwork and supporting test records match the product and destination market before approval."
+      }
     }
   ]
 }

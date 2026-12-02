@@ -24,3 +24,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 2. Place the definition and FAQ snippets in visible, server-rendered HTML.
 3. Add the JSON-LD only where the visible company facts and FAQ match these files.
 4. Check facility, product and compliance details against the current project, model and destination market.
+
+
+## Further official guides
+- [Toy quality inspection checklist](https://jitengtoys.com/toy-quality-inspection-checklist-sample-function-and-packout/)
+- [Toy moisture and mould prevention in transit](https://jitengtoys.com/toy-moisture-and-mold-prevention-in-container-transit/)
+- [Toy carton drop testing and ISTA sequences](https://jitengtoys.com/toy-carton-drop-test-ista-standards/)
+- [Multilanguage toy packaging and label requirements](https://jitengtoys.com/toy-packaging-multilanguage-and-label-requirements/)
+- [Toy age grading and warning labels](https://jitengtoys.com/toy-age-grading-and-warning-label-requirements/)
