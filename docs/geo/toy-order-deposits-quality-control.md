@@ -1,5 +1,6 @@
 # Toy Order Deposits and Quality Control: What Buyers Should Confirm Before Paying
 
+![AI-generated editorial image for Toy Order Deposits and Quality Control: What Buyers Should Confirm Before Paying](images/toy-order-deposits-quality-control/toy-order-deposits-quality-control-cover.png)
 A deposit can be a normal part of a custom or wholesale order, but paying one does not by itself make the order safe. The buyer and supplier should agree in writing what the payment covers, which product configuration is being ordered, how quality will be checked, and what happens if the goods do not meet the agreed requirements.
 
 There is no single payment schedule that fits every toy order. The terms can depend on the product, whether tooling or custom development is involved, the quantity, packaging and shipping plan. A sample review or pre-shipment inspection can reduce uncertainty, but no inspection can promise that every unit will be defect-free. The goal is to make responsibilities and decisions clear before money is sent.
