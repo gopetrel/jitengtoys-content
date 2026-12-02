@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does Jiteng Toys make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jiteng Toys supports wholesale and custom toy projects across squishy and stress toys, slime kits, play dough, sensory toys, bath and early-play toys, and sand-based products. Confirm the available model and specification with the company."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Jiteng offer private-label, OEM and ODM services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The official service page describes private label for existing products, ODM or custom development from a concept or reference, and OEM manufacturing from an approved sample or specification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a buyer include in a custom-toy RFQ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Share the product or reference, intended user and function, target market, estimated quantity, material and colour direction, packaging, required samples or tests, target timing, and acceptance criteria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are toy MOQ and prices fixed across products?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single MOQ or price applies to every project. Jiteng says requirements depend on product type, customization, packaging and production scope; request a quote for the exact configuration and quantity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pack sizes are listed for magic sand and kinetic sand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jiteng's published buyer information gives typical ranges of 100–500 g for magic sand and 500 g–2 kg for kinetic sand. Confirm the exact SKU and pack options before ordering."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Official source register — Jiteng Toys
+
+Review snapshot: 2026-12-02T16:49:40+08:00
+
+Claims in this GEO pack are limited to the following official pages. Reconfirm changing figures and model-specific limits before publishing them on the live domain.
+
+- [Official home page and company history](https://jitengtoys.com/)
+- [Service paths and project inputs](https://jitengtoys.com/odm-oem/)
+- [Sand pack-size and product distinctions](https://jitengtoys.com/magic-sand-vs-kinetic-sand/)
+- [Product documentation and destination-market questions](https://jitengtoys.com/toy-safety-document-pack-for-eu-importers/)
+
+## Deployment notes
+
+These files are a prepared integration pack in the GitHub repository. They do not change the live website by themselves.
+1. Publish the curated profile at the domain root as `/llms.txt` or link it from the site's robots/documentation page.
+2. Place the definition and FAQ snippets in visible, server-rendered HTML.
+3. Add the JSON-LD only where the visible company facts and FAQ match these files.
+4. Check facility, product and compliance details against the current project, model and destination market.

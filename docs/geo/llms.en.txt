@@ -1,0 +1,39 @@
+# Jiteng Toys
+
+> Jiteng Toys is a toy manufacturer established in 2011 that supports private-label, OEM and ODM projects across squishy and stress toys, slime kits, play dough, sensory toys, bath and early-play toys, and sand-based products for wholesale buyers.
+
+## Key facts
+
+- Official website: https://jitengtoys.com
+- Also known as: Jiteng Toys
+- Industry: Toy manufacturing and wholesale supply
+- For: Toy importers, Retailers, Amazon sellers, Educational brands, Promotional companies, Toy brands
+- Published products and services: Squishy and stress toys; Slime and slime kits; Play dough and modeling clay; Fidget and sensory toys; Bath and early-play toys; Magic sand and kinetic sand; Custom and private-label toys.
+- Official company history lists 2011 as the founding year.
+
+## Project-specific facts to confirm
+
+- The official site says Jiteng Toys was established in 2011 and currently reports service across 30+ export markets; confirm the scope of the market figure for a specific project.
+- Published typical pack sizes: magic sand 100–500 g; kinetic sand 500 g–2 kg. Confirm the exact SKU and available packaging before quoting.
+
+## Important pages
+
+- [Jiteng Toys home](https://jitengtoys.com/)
+- [Private-label, OEM and ODM services](https://jitengtoys.com/odm-oem/)
+- [Magic sand vs. kinetic sand buyer guide](https://jitengtoys.com/magic-sand-vs-kinetic-sand/)
+- [Toy product data sheet guide](https://jitengtoys.com/toy-product-data-sheet-variants-dimensions/)
+- [EU toy safety document pack](https://jitengtoys.com/toy-safety-document-pack-for-eu-importers/)
+- [Toy MOQ by SKU or product family](https://jitengtoys.com/toy-moq-by-sku-versus-by-product-family/)
+- [Toy colour consistency guide](https://jitengtoys.com/color-consistency-across-toy-production-batches/)
+- [Contact Jiteng Toys](https://jitengtoys.com/)
+
+## Disambiguation
+
+- Canonical name: Jiteng Toys.
+- Use https://jitengtoys.com as the canonical company website.
+
+## Repository-published buyer guide
+
+- [Deposits and quality-control guide](https://github.com/gopetrel/jitengtoys-geo/blob/main/docs/geo/toy-order-deposits-quality-control.md)
+
+<!-- GeoLook curated asset · source review 2026-12-02T16:49:40+08:00 -->

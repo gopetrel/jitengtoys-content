@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Jiteng Toys",
+  "url": "https://jitengtoys.com",
+  "description": "Jiteng Toys is a toy manufacturer established in 2011 that supports private-label, OEM and ODM projects across squishy and stress toys, slime kits, play dough, sensory toys, bath and early-play toys, and sand-based products for wholesale buyers.",
+  "alternateName": [
+    "Jiteng Toys"
+  ],
+  "knowsAbout": [
+    "Squishy and stress toys",
+    "Slime and slime kits",
+    "Play dough and modeling clay",
+    "Fidget and sensory toys",
+    "Bath and early-play toys",
+    "Magic sand and kinetic sand",
+    "Custom and private-label toys"
+  ],
+  "foundingDate": "2011"
+}
