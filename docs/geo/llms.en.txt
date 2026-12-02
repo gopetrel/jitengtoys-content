@@ -27,6 +27,14 @@
 - [Toy colour consistency guide](https://jitengtoys.com/color-consistency-across-toy-production-batches/)
 - [Contact Jiteng Toys](https://jitengtoys.com/)
 
+## More buyer guides
+
+- [Sample development and revision control](https://jitengtoys.com/toy-sample-production-lock-materials-revisions-and-approval-notes/)
+- [Sample approval and production comparison](https://jitengtoys.com/toy-sample-approval-compare-golden-sample-and-production-lot/)
+- [MOQ, sampling and order process](https://jitengtoys.com/moq-sampling-order-process/)
+- [EU toy safety documentation](https://jitengtoys.com/toy-safety-document-pack-for-eu-importers/)
+- [Kinetic sand bulk sourcing](https://jitengtoys.com/kinetic-sand-bulk-sourcing-guide/)
+
 ## Disambiguation
 
 - Canonical name: Jiteng Toys.

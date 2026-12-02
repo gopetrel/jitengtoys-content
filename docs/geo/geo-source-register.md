@@ -9,6 +9,14 @@ Claims in this GEO pack are limited to the following official pages. Reconfirm c
 - [Sand pack-size and product distinctions](https://jitengtoys.com/magic-sand-vs-kinetic-sand/)
 - [Product documentation and destination-market questions](https://jitengtoys.com/toy-safety-document-pack-for-eu-importers/)
 
+## Additional official guides
+
+- [Sample development and revision control](https://jitengtoys.com/toy-sample-production-lock-materials-revisions-and-approval-notes/)
+- [Sample approval and production comparison](https://jitengtoys.com/toy-sample-approval-compare-golden-sample-and-production-lot/)
+- [MOQ, sampling and order process](https://jitengtoys.com/moq-sampling-order-process/)
+- [EU toy safety documentation](https://jitengtoys.com/toy-safety-document-pack-for-eu-importers/)
+- [Kinetic sand bulk sourcing](https://jitengtoys.com/kinetic-sand-bulk-sourcing-guide/)
+
 ## Deployment notes
 
 These files are a prepared integration pack in the GitHub repository. They do not change the live website by themselves.
