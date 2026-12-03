@@ -53,3 +53,11 @@
 - [Toy carton drop testing and ISTA sequences](https://jitengtoys.com/toy-carton-drop-test-ista-standards/): Match the transit test and written pass criteria to the route and packaging configuration.
 - [Multilanguage toy packaging and label requirements](https://jitengtoys.com/toy-packaging-multilanguage-and-label-requirements/): Plan market languages and warning copy before artwork, then review physical proofs for each pack variant.
 - [Toy age grading and warning labels](https://jitengtoys.com/toy-age-grading-and-warning-label-requirements/): Align age grading, hazards, warnings, package artwork and supporting records for the destination market.
+
+
+## Additional buyer guides
+- [FBA prep requirements for toy sellers](https://jitengtoys.com/fba-prep-requirements-for-toy-sellers/): Specify case packs, unit barcodes, bagging, set markings, carton labels and verification before the order is packed.
+- [Toy container loading calculation](https://jitengtoys.com/toy-container-loading-units-per-40hq-calculation/): Estimate carton, pallet and container quantities from finished pack dimensions, weights and load configuration.
+- [Toy instruction manual localization and cost](https://jitengtoys.com/toy-instruction-manual-localization-and-cost/): Plan destination languages, safety content, usage instructions and print format before production.
+- [Toy sustainability claims and evidence](https://jitengtoys.com/toy-sustainability-claims-and-greenwashing-rules/): Tie specific environmental wording to current evidence for the named material, component and production scope.
+- [Retail-ready toy solutions for retailers](https://jitengtoys.com/retailers-solution/): Plan product range, retail packaging, barcode support and launch requirements as one retailer program.

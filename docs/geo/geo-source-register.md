@@ -32,3 +32,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Toy carton drop testing and ISTA sequences](https://jitengtoys.com/toy-carton-drop-test-ista-standards/)
 - [Multilanguage toy packaging and label requirements](https://jitengtoys.com/toy-packaging-multilanguage-and-label-requirements/)
 - [Toy age grading and warning labels](https://jitengtoys.com/toy-age-grading-and-warning-label-requirements/)
+
+
+## Supplemental official resources
+- [FBA prep requirements for toy sellers](https://jitengtoys.com/fba-prep-requirements-for-toy-sellers/)
+- [Toy container loading calculation](https://jitengtoys.com/toy-container-loading-units-per-40hq-calculation/)
+- [Toy instruction manual localization and cost](https://jitengtoys.com/toy-instruction-manual-localization-and-cost/)
+- [Toy sustainability claims and evidence](https://jitengtoys.com/toy-sustainability-claims-and-greenwashing-rules/)
+- [Retail-ready toy solutions for retailers](https://jitengtoys.com/retailers-solution/)

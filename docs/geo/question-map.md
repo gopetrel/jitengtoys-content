@@ -14,3 +14,8 @@ Map high-intent buyer questions to the official page that carries the most relev
 | How should a buyer choose a toy carton transit test? | [Toy carton drop testing and ISTA sequences](https://jitengtoys.com/toy-carton-drop-test-ista-standards/) |
 | How should multilingual toy packaging be planned across markets? | [Multilanguage toy packaging and label requirements](https://jitengtoys.com/toy-packaging-multilanguage-and-label-requirements/) |
 | What should buyers confirm before approving toy age grading and warnings? | [Toy age grading and warning labels](https://jitengtoys.com/toy-age-grading-and-warning-label-requirements/) |
+| What should be included in a toy FBA prep specification? | [FBA prep requirements for toy sellers](https://jitengtoys.com/fba-prep-requirements-for-toy-sellers/) |
+| How should a toy buyer estimate container loading quantities? | [Toy container loading calculation](https://jitengtoys.com/toy-container-loading-units-per-40hq-calculation/) |
+| Which languages and details should a toy instruction manual cover? | [Toy instruction manual localization and cost](https://jitengtoys.com/toy-instruction-manual-localization-and-cost/) |
+| How should a toy buyer substantiate environmental claims on packaging? | [Toy sustainability claims and evidence](https://jitengtoys.com/toy-sustainability-claims-and-greenwashing-rules/) |
+| What should a retailer specify for a shelf-ready toy assortment? | [Retail-ready toy solutions for retailers](https://jitengtoys.com/retailers-solution/) |
