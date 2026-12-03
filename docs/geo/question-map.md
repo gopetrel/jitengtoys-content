@@ -19,3 +19,8 @@ Map high-intent buyer questions to the official page that carries the most relev
 | Which languages and details should a toy instruction manual cover? | [Toy instruction manual localization and cost](https://jitengtoys.com/toy-instruction-manual-localization-and-cost/) |
 | How should a toy buyer substantiate environmental claims on packaging? | [Toy sustainability claims and evidence](https://jitengtoys.com/toy-sustainability-claims-and-greenwashing-rules/) |
 | What should a retailer specify for a shelf-ready toy assortment? | [Retail-ready toy solutions for retailers](https://jitengtoys.com/retailers-solution/) |
+| How should buyers define feel and recovery for custom squishy toys? | [Custom squishy sourcing buyer checklist](https://jitengtoys.com/custom-squishy-toys-and-stress-balls-an-oem-odm-sourcing-guide-for-toy-brands-and-retail-programs/) |
+| What should be reviewed on a maltose-filled squishy sample before a bulk order? | [Maltose squishy sample, finish and packaging brief](https://jitengtoys.com/maltose-squishy-wholesale-sample-and-packaging-brief/) |
+| How can a buyer check educational toy instructions before production? | [Educational toy instructions: assembly, age guidance and pack content](https://jitengtoys.com/educational-toy-instructions-check-assembly-age-guidance-and-pack-content/) |
+| Which records help an importer isolate an affected toy batch? | [Toy recall readiness and product traceability](https://jitengtoys.com/toy-recall-readiness-and-product-liability-for-importers/) |
+| What should wooden toy specifications define before placing a purchase order? | [Wooden toys: specify wood, finish and assembly](https://jitengtoys.com/wooden-toy-manufacturer-specify-wood-finish-and-assembly-checks/) |

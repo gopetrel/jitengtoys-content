@@ -161,6 +161,46 @@
         "@type": "Answer",
         "text": "Share the target market and sales channel, product categories or themes, age groups and price points, preferred assortment and retail pack formats, barcode and label needs, quantities and launch timing. This lets the supplier plan product selection and shelf-ready preparation together."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How should buyers define feel and recovery for custom squishy toys?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Name the material and construction, firmness or recovery behavior, expected response after packing, surface and print details. Approve an identified sample and agree how feel or recovery will be observed; the word soft alone is not a repeatable specification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be reviewed on a maltose-filled squishy sample before a bulk order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the style and revision, supplier-provided construction and material information, shape, surface, color and squeeze-release behavior, artwork, and pack contents. Record deviations, approvals and the responsible owner in a dated release set."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can a buyer check educational toy instructions before production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask a target adult reviewer to unpack and follow the instructions without verbal help. Compare the parts list with the physical kit, note pauses, rereading or guesses, and clarify age guidance, setup, use, cleanup and storage before artwork is finalized."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which records help an importer isolate an affected toy batch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Link batch codes to production and material lots, test reports, customer or warehouse dispatches, complaints and retained samples. A mock trace should confirm that the importer can identify both the source of a batch and where it was shipped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should wooden toy specifications define before placing a purchase order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Name the wood species or engineered material, destination-related moisture expectations, finish and color reference, and assembly method for each joint. Define the sample and inspection checks for finish, edges, joints and moving parts, then keep the approved material and finish records with the product revision."
+      }
     }
   ]
 }

@@ -40,3 +40,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Toy instruction manual localization and cost](https://jitengtoys.com/toy-instruction-manual-localization-and-cost/)
 - [Toy sustainability claims and evidence](https://jitengtoys.com/toy-sustainability-claims-and-greenwashing-rules/)
 - [Retail-ready toy solutions for retailers](https://jitengtoys.com/retailers-solution/)
+
+
+## Additional specification references
+- [Custom squishy sourcing buyer checklist](https://jitengtoys.com/custom-squishy-toys-and-stress-balls-an-oem-odm-sourcing-guide-for-toy-brands-and-retail-programs/)
+- [Maltose squishy sample, finish and packaging brief](https://jitengtoys.com/maltose-squishy-wholesale-sample-and-packaging-brief/)
+- [Educational toy instructions: assembly, age guidance and pack content](https://jitengtoys.com/educational-toy-instructions-check-assembly-age-guidance-and-pack-content/)
+- [Toy recall readiness and product traceability](https://jitengtoys.com/toy-recall-readiness-and-product-liability-for-importers/)
+- [Wooden toys: specify wood, finish and assembly](https://jitengtoys.com/wooden-toy-manufacturer-specify-wood-finish-and-assembly-checks/)
