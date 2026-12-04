@@ -48,3 +48,9 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Educational toy instructions: assembly, age guidance and pack content](https://jitengtoys.com/educational-toy-instructions-check-assembly-age-guidance-and-pack-content/)
 - [Toy recall readiness and product traceability](https://jitengtoys.com/toy-recall-readiness-and-product-liability-for-importers/)
 - [Wooden toys: specify wood, finish and assembly](https://jitengtoys.com/wooden-toy-manufacturer-specify-wood-finish-and-assembly-checks/)
+
+- [Toy safety testing plan: age, materials and use risks](https://jitengtoys.com/toy-safety-testing-plan-match-age-materials-and-use-risks/)
+- [Toy product differentiation: feature, sample and retail story](https://jitengtoys.com/toy-product-differentiation-link-feature-sample-and-retail-story/)
+- [Toy packaging artwork review: claims, labels and components](https://jitengtoys.com/toy-packaging-supplier-approve-artwork-inserts-and-shipping-cartons/)
+- [Toy parts inventory: trace components and kit completeness](https://jitengtoys.com/toy-parts-inventory-trace-components-replacements-and-kit-completeness/)
+- [Bath and water-play toys: buyer specification guide](https://jitengtoys.com/bath-and-water-play-toys-a-buyers-specification-guide-for-water-safe-sensory-lines/)
